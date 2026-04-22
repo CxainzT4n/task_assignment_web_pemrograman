@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrasi</title>
+</head>
+<body>
+    <h1 style="text-align: center;">Pendaftaran Mahasiswa</h1>
+    <form action="" style="display: block;
+    margin: 10px auto;
+    text-align: left;
+    width: 200px;">
+        <div>
+            <label for="nama">Nama Lengkap:</label>
+            <input type="text" id="nama" name="nama" required>
+        </div>
+        <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div>
+            <label for="jenis-kelamin">Jenis Kelamin:</label>
+        </div>
+        <div>
+            <input type="radio" name="jenis-kelamin" id="jenis-kelamin" checked value="laki-laki" required>
+            <label for="jenis-kelamin">Laki-laki</label>
+            <input type="radio" name="jenis-kelamin" id="jenis-kelamin" value="perempuan" required>
+            <label for="jenis-kelamin">Perempuan</label>
+        </div>
+        <div>
+            <label for="pass">Password:</label>
+            <input type="password" id="pass" name="pass" required>
+        </div>
+        <label for="Hobi">Hobi</label>
+        <div>
+            <input type="checkbox" name="hobi" id="hobi1" value="membaca">
+            <label for="hobi1">Membaca</label>
+            <input type="checkbox" name="hobi" id="hobi2" value="bermain">
+            <label for="hobi2">Bermain</label>
+        </div> 
+        <div>
+            <label for="tanggal-lahir">Tanggal Lahir:</label>
+            <input type="date" id="tanggal-lahir" name="tanggal-lahir" required>
+        </div>
+        <div>
+        <label for="file">Upload File:</label>
+        <div>
+            <input type="file" id="file" name="file">
+        </div>
+        </div>
+        <div style="margin-top: 10px; display: flex; justify-content: space-between;">
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </div>
+    </form>
+</body>
+</html>
